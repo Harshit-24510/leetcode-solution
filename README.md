@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Harshit-24510/leetcode-solution/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Harshit-24510/leetcode-solution/tree/master/0018-4sum) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshit-24510/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Harshit-24510/leetcode-solution/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Harshit-24510/leetcode-solution/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshit-24510/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Harshit-24510/leetcode-solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Harshit-24510/leetcode-solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
