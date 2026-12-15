@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0059-spiral-matrix-ii) |
 | [0078-subsets](https://github.com/Harshit-24510/leetcode-solution/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0090-subsets-ii) |
+| [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Harshit-24510/leetcode-solution/tree/master/0268-missing-number) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harshit-24510/leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Harshit-24510/leetcode-solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Harshit-24510/leetcode-solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Harshit-24510/leetcode-solution/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/Harshit-24510/leetcode-solution/tree/master/1301-number-of-paths-with-max-score) |
@@ -396,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harshit-24510/leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshit-24510/leetcode-solution/tree/master/2097-valid-arrangement-of-pairs) |
