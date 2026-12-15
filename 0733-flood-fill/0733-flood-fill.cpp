@@ -1,30 +1,28 @@
+
 class Solution {
 public:
+    void dfs(int i, int j, vector<vector<int>>& image, int color, int startcolor) {
+        int n = image.size();
+        int m = image[0].size();
+
+        if(i < 0 || j < 0 || i >= n || j >= m) return;
+        if(image[i][j] != startcolor) return;
+
+        image[i][j] = color;
+
+        dfs(i-1, j, image, color, startcolor);
+        dfs(i+1, j, image, color, startcolor);
+        dfs(i, j-1, image, color, startcolor);
+        dfs(i, j+1, image, color, startcolor);
+    }
+
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
-        int n=image.size();
-        int m=image[0].size();
-        int startcolor=image[sr][sc];
-        if(startcolor==color) return image;
-        queue<pair<int,int>>q;
-        q.push({sr,sc});
-        image[sr][sc]=color;
-        int dr[4]={-1,0,1,0};
-        int dc[4]={0,1,0,-1};
-        while(!q.empty()){
-            int r=q.front().first;
-            int c=q.front().second;
-            q.pop();
-            for(int k=0;k<4;k++){
-                int nr=r+dr[k];
-                int nc=c+dc[k];
-                if(nr>=0 and nc>=0 and nr<n and nc<m and image[nr][nc]==startcolor){
-                    image[nr][nc]=color;
-                    q.push({nr,nc});
-                }
+        int startcolor = image[sr][sc];
 
+        if(startcolor == color) return image;
 
-            }
-        }
+        dfs(sr, sc, image, color, startcolor);
+
         return image;
     }
 };
