@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0059-spiral-matrix-ii) |
 | [0078-subsets](https://github.com/Harshit-24510/leetcode-solution/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0090-subsets-ii) |
+| [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0260-single-number-iii) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0059-spiral-matrix-ii) |
+| [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Harshit-24510/leetcode-solution/tree/master/0994-rotting-oranges) |
@@ -412,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
