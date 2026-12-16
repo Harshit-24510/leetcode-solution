@@ -1,56 +1,50 @@
+
 class Solution {
 public:
-    int orangesRotting(vector<vector<int>>& grid) {
-        int n=grid.size();
-        int m=grid[0].size();
+    int n,m;
+
+    void dfs(int i,int j,int t,vector<vector<int>>& grid,
+             vector<vector<int>>& time){
+
+        if(i<0 || j<0 || i>=n || j>=m) return;
+        if(grid[i][j]==0) return;
+        if(t>=time[i][j]) return;
+
+        time[i][j]=t;
+
         int dx[4]={-1,0,1,0};
         int dy[4]={0,1,0,-1};
-        queue<pair<int,int>>q;
-        int time=0;
-        vector<vector<int>>vis(n,vector<int>(m,0));
-        //loop for queue push
+
+        for(int k=0;k<4;k++){
+            dfs(i+dx[k],j+dy[k],t+1,grid,time);
+        }
+    }
+
+    int orangesRotting(vector<vector<int>>& grid) {
+        n=grid.size();
+        m=grid[0].size();
+
+        vector<vector<int>>time(n,vector<int>(m,1e9));
+
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(grid[i][j]==2){
-                    q.push({i,j});
-                    vis[i][j]=1;
-                    
+                    dfs(i,j,0,grid,time);
                 }
             }
         }
-        //BFS
-        while(!q.empty()){
-            int size=q.size();
-            bool rotten=false;
-            for(int i=0;i<size;i++){
-                int r=q.front().first;
-                int c=q.front().second;
-                q.pop();
-                for(int k=0;k<4;k++){
-                    int nr=r+dx[k];
-                    int nc=c+dy[k];
-                    if(nr<0 or nc<0 or nr>=n or nc>=m) continue;
-                    if(grid[nr][nc]==1 and !vis[nr][nc]){
-                        grid[nr][nc]=2;
-                        vis[nr][nc]=2;
-                        q.push({nr,nc});
-                        rotten=true;
-                    }
-                }
-            }
-            if(rotten){
-                time++;
-            }
-        }
+
+        int ans=0;
+
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(grid[i][j]==1){
-                    return -1;
+                    if(time[i][j]==1e9) return -1;
+                    ans=max(ans,time[i][j]);
                 }
             }
         }
-        return time;
-        
-        
+
+        return ans;
     }
 };
