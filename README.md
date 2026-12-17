@@ -357,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/Harshit-24510/leetcode-solution/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/Harshit-24510/leetcode-solution/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Harshit-24510/leetcode-solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Harshit-24510/leetcode-solution/tree/master/0207-course-schedule) |
+| [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Harshit-24510/leetcode-solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Harshit-24510/leetcode-solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Harshit-24510/leetcode-solution/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Harshit-24510/leetcode-solution/tree/master/0207-course-schedule) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harshit-24510/leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
@@ -600,4 +604,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Harshit-24510/leetcode-solution/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
