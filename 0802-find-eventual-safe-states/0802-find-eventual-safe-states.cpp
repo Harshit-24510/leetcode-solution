@@ -1,54 +1,47 @@
+
 class Solution {
-private:
-    bool dfs(int node, vector<vector<int>>& graph,
-             vector<int>& vis, vector<int>& pathVis) {
-
-        vis[node] = 1;
-        pathVis[node] = 1;
-
-        for(auto adjnode : graph[node]) {
-
-            // If node is not visited
-            if(!vis[adjnode]) {
-                if(dfs(adjnode, graph, vis, pathVis)) {
-                    return true;
-                }
-            }
-
-            // If node is already in current DFS path
-            else if(pathVis[adjnode]) {
-                return true;
-            }
-        }
-
-        // Remove node from current DFS path
-        pathVis[node] = 0;
-
-        return false;
-    }
-
 public:
     vector<int> eventualSafeNodes(vector<vector<int>>& graph) {
+        int v = graph.size();
 
-        int n = graph.size();
+        queue<int> q;
+        vector<vector<int>> topo(v);
+        vector<int> indegree(v, 0);
+        vector<int> safenodes;
 
-        vector<int> vis(n, 0);
-        vector<int> pathVis(n, 0);
-
-        vector<int> ans;
-
-        for(int i = 0; i < n; i++) {
-            if(!vis[i]) {
-                dfs(i, graph, vis, pathVis);
+        // Reverse graph banana
+        for(int i = 0; i < v; i++) {
+            for(auto it : graph[i]) {
+                topo[it].push_back(i);
+                indegree[i]++;
             }
         }
 
-        for(int i = 0; i < n; i++) {
-            if(!pathVis[i]) {
-                ans.push_back(i);
+        // Terminal nodes ko queue mein daalna
+        for(int i = 0; i < v; i++) {
+            if(indegree[i] == 0) {
+                q.push(i);
             }
         }
 
-        return ans;
+    
+        while(!q.empty()) {
+            int node = q.front();
+            q.pop();
+
+            safenodes.push_back(node);
+
+            for(auto it : topo[node]) {
+                indegree[it]--;
+
+                if(indegree[it] == 0) {
+                    q.push(it);
+                }
+            }
+        }
+
+        sort(safenodes.begin(), safenodes.end());
+
+        return safenodes;
     }
 };
