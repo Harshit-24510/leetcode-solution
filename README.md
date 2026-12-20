@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Harshit-24510/leetcode-solution/tree/master/0041-first-missing-positive) |
+| [0127-word-ladder](https://github.com/Harshit-24510/leetcode-solution/tree/master/0127-word-ladder) |
 | [0268-missing-number](https://github.com/Harshit-24510/leetcode-solution/tree/master/0268-missing-number) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshit-24510/leetcode-solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Harshit-24510/leetcode-solution/tree/master/1386-cinema-seat-allocation) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0032-longest-valid-parentheses) |
 | [0091-decode-ways](https://github.com/Harshit-24510/leetcode-solution/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/Harshit-24510/leetcode-solution/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/Harshit-24510/leetcode-solution/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Harshit-24510/leetcode-solution/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/Harshit-24510/leetcode-solution/tree/master/0316-remove-duplicate-letters) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Harshit-24510/leetcode-solution/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Harshit-24510/leetcode-solution/tree/master/0207-course-schedule) |
@@ -639,4 +642,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Harshit-24510/leetcode-solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Harshit-24510/leetcode-solution/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
