@@ -1,20 +1,19 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        map<int,int>mpp;
-        vector<int>v;
-        for(int i=0;i<bulbs.size();i++){
-            mpp[bulbs[i]]++;
+        bool isOn[101] = {false};
+
+        for(int b : bulbs) {
+            isOn[b] = !isOn[b];
         }
-        for(auto it:mpp){
-            if(it.second%2!=0){
-                v.push_back(it.first);
-            }
-            else{
-                continue;
+
+        vector<int> result;
+
+        for(int i = 1; i <= 100; i++) {
+            if (isOn[i]) {
+                result.push_back(i);
             }
         }
-        return v;
-        
+        return result;
     }
 };
