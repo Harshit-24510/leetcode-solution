@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/Harshit-24510/leetcode-solution/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshit-24510/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Harshit-24510/leetcode-solution/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Harshit-24510/leetcode-solution/tree/master/0041-first-missing-positive) |
 | [0127-word-ladder](https://github.com/Harshit-24510/leetcode-solution/tree/master/0127-word-ladder) |
 | [0268-missing-number](https://github.com/Harshit-24510/leetcode-solution/tree/master/0268-missing-number) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshit-24510/leetcode-solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Harshit-24510/leetcode-solution/tree/master/1386-cinema-seat-allocation) |
 | [2032-two-out-of-three](https://github.com/Harshit-24510/leetcode-solution/tree/master/2032-two-out-of-three) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Harshit-24510/leetcode-solution/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshit-24510/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [1288-remove-covered-intervals](https://github.com/Harshit-24510/leetcode-solution/tree/master/1288-remove-covered-intervals) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshit-24510/leetcode-solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Harshit-24510/leetcode-solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/Harshit-24510/leetcode-solution/tree/master/0316-remove-duplicate-letters) |
 | [0678-valid-parenthesis-string](https://github.com/Harshit-24510/leetcode-solution/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [0856-score-of-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harshit-24510/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
@@ -398,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Harshit-24510/leetcode-solution/tree/master/0207-course-schedule) |
 | [0301-remove-invalid-parentheses](https://github.com/Harshit-24510/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/Harshit-24510/leetcode-solution/tree/master/0542-01-matrix) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Harshit-24510/leetcode-solution/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -418,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Harshit-24510/leetcode-solution/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/1254-number-of-closed-islands) |
@@ -488,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Harshit-24510/leetcode-solution/tree/master/0207-course-schedule) |
+| [0721-accounts-merge](https://github.com/Harshit-24510/leetcode-solution/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Harshit-24510/leetcode-solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Harshit-24510/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Harshit-24510/leetcode-solution/tree/master/0787-cheapest-flights-within-k-stops) |
