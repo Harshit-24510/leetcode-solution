@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Harshit-24510/leetcode-solution/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/Harshit-24510/leetcode-solution/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/Harshit-24510/leetcode-solution/tree/master/0131-palindrome-partitioning) |
+| [0198-house-robber](https://github.com/Harshit-24510/leetcode-solution/tree/master/0198-house-robber) |
 | [0403-frog-jump](https://github.com/Harshit-24510/leetcode-solution/tree/master/0403-frog-jump) |
 | [0542-01-matrix](https://github.com/Harshit-24510/leetcode-solution/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Harshit-24510/leetcode-solution/tree/master/0678-valid-parenthesis-string) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Harshit-24510/leetcode-solution/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/Harshit-24510/leetcode-solution/tree/master/0130-surrounded-regions) |
+| [0198-house-robber](https://github.com/Harshit-24510/leetcode-solution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Harshit-24510/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0216-combination-sum-iii) |
 | [0260-single-number-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/0260-single-number-iii) |
