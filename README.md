@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Harshit-24510/leetcode-solution/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Harshit-24510/leetcode-solution/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Harshit-24510/leetcode-solution/tree/master/1201-ugly-number-iii) |
 | [1631-path-with-minimum-effort](https://github.com/Harshit-24510/leetcode-solution/tree/master/1631-path-with-minimum-effort) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harshit-24510/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -720,4 +721,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Harshit-24510/leetcode-solution/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Harshit-24510/leetcode-solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
